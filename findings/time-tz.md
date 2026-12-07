@@ -42,3 +42,9 @@ OffsetDateTime::from_unix_timestamp(-1830380400)?.to_timezone(timezones::db::afr
 
 - **Asia/Tehran / Iran:** the snapshot already contains 2022b's abolition of Iranian DST, which the 2022a oracle does not have. This accounts for the OFFSET entries in those zones from 2023-03-21 on. 400 records were written; records are capped at 200 per zone.
 - **DST_FLAG:** remaining entries in Casablanca, El_Aaiun, Dublin and Windhoek come from how time-tz derives isdst from negative saves.
+
+## Status update (2026-12-07): item (b) FIXED upstream
+Upstream fixed the UNTIL `s`/`u` suffix parsing in commit [3e522709c6](https://github.com/Yuri6037/time-tz/commit/3e522709c69b42c01b55fdaf4abddaedf53054f2) on `develop` (3.0.0-rc, newer parse-zoneinfo). Re-verified with [repro/rust-time-tz-3.0](repro/rust-time-tz-3.0):
+* Almaty 2004-10-31 01:59:59 → unique 1099162799 ✓ (was Ambiguous)
+* Bissau 1912-01-01T01:00Z → −3600 ✓ (was −3740)
+* New York 2100-07-01 → −18000 ✗ (item (a), no transitions from 2100 on, still open)

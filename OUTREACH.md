@@ -31,3 +31,4 @@ Ready-to-file upstream reports. Filing from this account is blocked by the agent
 | 2026-12-07 | time-tz (#4) | filed: https://github.com/Yuri6037/time-tz/issues/26 |
 | 2026-12-07 | ICU (#1) | not filed: Jira needs a human account (still human-only) |
 | 2026-12-07 | .NET (#5) | not filed: PR #119662 (merged, .NET 11) may fix it; .NET 11 not available here to retest |
+| 2026-12-07 | time-tz#26 | maintainer fixed item (b), UNTIL s/u suffix, on develop 3e522709c6. Verified: Almaty and Bissau correct; item (a), post-2100, still fails. Replied once with confirmation. Matrix marked FIXED. |
