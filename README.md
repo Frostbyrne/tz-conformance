@@ -1,5 +1,7 @@
 # tz-conformance
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943358.svg)](https://doi.org/10.5281/zenodo.24943358)
+
 A cross-language conformance and differential-testing lab for **time-zone libraries**. Each library is checked against the reference **tzcode `localtime`** compiled from the *same* tzdata release and data form (main, rearguard or backzone) that the library ships, so data-version differences are not reported as bugs.
 
 **Scale:** 33 implementations, 598 zone names, ≈1.46M instant→local and ≈0.90M local→instant cases per implementation (moderate profile). Cases cover every transition (t−1, t, t+1) up to 2110, monthly samples 1800–2100, the POSIX-TZ footer region to 2500, pre-1900 LMT, and 32/64-bit extremes. Write-up: **https://frostbyrne.github.io/tz-conformance/** · Matrix: **[results/SUMMARY.md](results/SUMMARY.md)** · Classification: [findings/CLASSIFICATION.md](findings/CLASSIFICATION.md)

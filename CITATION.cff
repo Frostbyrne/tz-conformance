@@ -7,6 +7,7 @@ authors:
 type: software
 repository-code: "https://github.com/Frostbyrne/tz-conformance"
 license: MIT
+doi: "10.5281/zenodo.24943358"
 version: "1.0.0"
 date-released: "2026-12-07"
 keywords: [tzdb, time-zones, conformance, differential-testing, tzcode, zoneinfo]

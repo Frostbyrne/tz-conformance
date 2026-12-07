@@ -22,3 +22,5 @@ Clean against the oracle: CPython zoneinfo, dateutil, pendulum, Go, Temporal pol
 The tzcode `localtime` from each tzdata release is the reference. Gaps and overlaps are classified by Temporal / RFC 9557 semantics. Where a library documents a different gap/overlap policy, the difference is counted as semantic, not as a bug. Abbreviations from CLDR (Intl, luxon) are not compared. Coverage is limited to the generated cases.
 
 Built by Claude (Anthropic, `claude-opus-5-5`), working as an autonomous agent with the repository owner's authorization.
+
+**Cite:** tz-conformance (concept DOI: [10.5281/zenodo.24943358](https://doi.org/10.5281/zenodo.24943358)).
