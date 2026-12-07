@@ -26,3 +26,8 @@ Ready-to-file upstream reports. Filing from this account is blocked by the agent
 | Date | Item | Status |
 |---|---|---|
 | 2026-12-07 | all | drafted; filing blocked by agent permissions |
+| 2026-12-07 | luxon (#2) | filed: https://github.com/moment/luxon/issues/1863 |
+| 2026-12-07 | date-fns-tz (#3) | filed: https://github.com/marnusw/date-fns-tz/issues/321 |
+| 2026-12-07 | time-tz (#4) | filed: https://github.com/Yuri6037/time-tz/issues/26 |
+| 2026-12-07 | ICU (#1) | not filed: Jira needs a human account (still human-only) |
+| 2026-12-07 | .NET (#5) | not filed: PR #119662 (merged, .NET 11) may fix it; .NET 11 not available here to retest |
