@@ -1,0 +1,65 @@
+{
+ "impl": "cpp-stdchrono",
+ "harness_dir": "harness/cpp",
+ "argv": [
+  "bin/stdchrono"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T03:40:53-0600",
+ "reported": {
+  "tzdata": "2026f",
+  "impl": "libstdc++ std::chrono tzdb (GCC 16.2.1 20260810, GLIBCXX 16); source: /home/frost/tz-conformance/tzdb/2026f/zoneinfo/tzdata.zi"
+ },
+ "data_version_mismatch": false,
+ "oracle": "tzcode-2026f",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2026f/zoneinfo",
+ "impl_zone_count": 598,
+ "impl_extra_zones": [],
+ "elapsed_s": 66.6,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 1458974,
+  "l2u": 897272
+ },
+ "counts": {
+  "OFFSET": 0,
+  "ABBR": 0,
+  "DST_FLAG": 0,
+  "L2U_DEFAULT": 212028,
+  "L2U_CANDIDATE": 177528,
+  "MISSING_ZONE": 0,
+  "ERROR": 0,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "L2U_DEFAULT": {
+   "gap-start": 35504,
+   "gap-mid": 35504,
+   "gap-end": 35504,
+   "ovl-start": 35170,
+   "ovl-mid": 35170,
+   "ovl-end": 35170,
+   "ordinary": 6
+  },
+  "L2U_CANDIDATE": {
+   "gap-start": 35504,
+   "gap-mid": 71008,
+   "gap-end": 71008,
+   "ordinary": 8
+  }
+ },
+ "by_reason": {
+  "L2U_DEFAULT": {
+   "gap: impl refused": 106516,
+   "overlap: impl refused": 105512
+  },
+  "L2U_CANDIDATE": {
+   "gap: earlier == oracle later (fold-style swap)": 35504,
+   "gap: earlier inside gap (transition instant)": 71012,
+   "gap: later inside gap (transition instant)": 71012
+  }
+ }
+}

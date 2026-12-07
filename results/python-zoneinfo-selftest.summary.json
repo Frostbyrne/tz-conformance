@@ -1,0 +1,50 @@
+{
+ "impl": "python-zoneinfo-selftest",
+ "harness_dir": "harness/python-zoneinfo-selftest",
+ "argv": [
+  "/usr/bin/python3",
+  "-I",
+  "harness.py"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T04:08:08-0600",
+ "reported": {
+  "tzdata": "2026f",
+  "impl": "cpython-zoneinfo 3.14.6"
+ },
+ "data_version_mismatch": false,
+ "oracle": "tzcode-2026f",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2026f/zoneinfo",
+ "impl_zone_count": 598,
+ "impl_extra_zones": [],
+ "elapsed_s": 89.7,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 1458974,
+  "l2u": 897272
+ },
+ "counts": {
+  "OFFSET": 0,
+  "ABBR": 0,
+  "DST_FLAG": 0,
+  "L2U_DEFAULT": 0,
+  "L2U_CANDIDATE": 0,
+  "MISSING_ZONE": 0,
+  "ERROR": 564,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "ERROR": {
+   "past": 261,
+   "extreme": 303
+  }
+ },
+ "by_reason": {
+  "ERROR": {
+   "impl refused": 564
+  }
+ }
+}

@@ -1,0 +1,4 @@
+vendor/
+bin/
+dotnet/obj/
+dotnet/bin/

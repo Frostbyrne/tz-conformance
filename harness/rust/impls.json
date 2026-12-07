@@ -1,0 +1,8 @@
+{
+  "rust-chrono-tz": ["bin/rust-tz-harness", "chrono-tz"],
+  "rust-jiff-zoneinfo": ["bin/rust-tz-harness", "jiff-zoneinfo"],
+  "rust-jiff-TZDIR": ["bin/rust-tz-harness", "jiff-TZDIR"],
+  "rust-jiff-bundled": ["bin/rust-tz-harness", "jiff-bundled"],
+  "rust-tz-rs": ["bin/rust-tz-harness", "tz-rs"],
+  "rust-time-tz": ["bin/rust-tz-harness", "time-tz"]
+}

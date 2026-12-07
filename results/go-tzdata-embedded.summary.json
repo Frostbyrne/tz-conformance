@@ -1,0 +1,59 @@
+{
+ "impl": "go-tzdata-embedded",
+ "harness_dir": "harness/go",
+ "argv": [
+  "bin/goembed"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T03:52:55-0600",
+ "reported": {
+  "impl": "go-tzdata-embedded (time/tzdata) (go1.26.5-X:nodwarf5)",
+  "tzdata": "2025c"
+ },
+ "data_version_mismatch": false,
+ "note": "oracle forced to tzcode-2025c+backzone by --oracle-for (impl reports '2025c')",
+ "reported_after_restart": {
+  "impl": "go-tzdata-embedded (time/tzdata) (go1.26.5-X:nodwarf5)",
+  "tzdata": "2025c"
+ },
+ "oracle": "tzcode-2025c+backzone",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2025c+backzone/zoneinfo",
+ "impl_zone_count": 598,
+ "impl_extra_zones": [],
+ "elapsed_s": 530.3,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 1465155,
+  "l2u": 907616
+ },
+ "counts": {
+  "OFFSET": 0,
+  "ABBR": 0,
+  "DST_FLAG": 0,
+  "L2U_DEFAULT": 109218,
+  "L2U_CANDIDATE": 0,
+  "MISSING_ZONE": 0,
+  "ERROR": 0,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "L2U_DEFAULT": {
+   "gap-start": 17647,
+   "gap-mid": 17638,
+   "gap-end": 17631,
+   "ovl-start": 18755,
+   "ovl-mid": 18770,
+   "ovl-end": 18774,
+   "ordinary": 3
+  }
+ },
+ "by_reason": {
+  "L2U_DEFAULT": {
+   "gap: impl default == earlier": 52919,
+   "overlap": 56299
+  }
+ }
+}

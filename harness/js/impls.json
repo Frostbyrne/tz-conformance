@@ -1,0 +1,8 @@
+{
+  "js-node-intl": ["node", "harness.js", "node-intl"],
+  "js-node-date": ["node", "harness.js", "node-date"],
+  "js-temporal-polyfill": ["node", "harness.js", "temporal"],
+  "js-luxon": ["node", "harness.js", "luxon"],
+  "js-moment-timezone": ["node", "harness.js", "moment-tz"],
+  "js-date-fns-tz": ["node", "harness.js", "date-fns-tz"]
+}

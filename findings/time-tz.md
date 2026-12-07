@@ -1,0 +1,44 @@
+# time-tz
+
+- Version: time-tz 2.0.0 + time 0.3.55. The bundled data is an unreleased tzdb git snapshot between 2022a and 2022b (its tz/NEWS says "Unreleased, experimental changes" above 2022a). It already has the Kyiv rename and the main-format negative DST. 3.0.0-rc.6.0.1 exists but is only a release candidate and was not tested.
+- Harness `rust-time-tz`. Oracle: `2022a+rearguard`, chosen with `--oracle-for`. Probes showed main-format zones with no backzone, and isdst false for Dublin winter time.
+- Differential (moderate profile, 595 zones):
+
+| category | count |
+|---|---|
+| OFFSET | 40,782 |
+| ABBR | 35 |
+| DST_FLAG | 2,954 |
+| L2U_DEFAULT | 216,030 |
+| L2U_CANDIDATE | 237,432 |
+| ERROR | 342 |
+| MISSING_ZONE | 1 (Factory) |
+
+- Repro: `findings/repro/rust` (`cargo run --release`); only public API.
+
+## 1. NEW: no DST from 2100 on
+
+- `OffsetDateTime::from_unix_timestamp(4118083200)?.to_timezone(timezones::db::america::NEW_YORK).offset()` gives -18000; expected -14400 (EDT).
+- **Cross-checks:** the oracle (2022a and 2026f), jiff and tz-rs give -14400.
+- **Root cause:** the same as chrono-tz#135. The build script uses `parse_zoneinfo::transitions::TableTransitions`, which only iterates years 1800..2100.
+- **Extent:** about 40.6k of the OFFSET entries (all 'future'/'trans' after 2099) and the post-2099 l2u entries.
+- **Upstream:** the full issue list of Yuri6037/time-tz (16 issues) has no report. **NEW** for time-tz; known upstream as chrono-tz#135.
+
+## 2. NEW: Zone-line UNTIL times with an `s`/`u` suffix are applied as wall-clock times
+
+```rust
+datetime!(2004-10-31 1:59:59).assume_timezone(timezones::db::asia::ALMATY)
+// got OffsetResult::Ambiguous(1099162799, 1099166399); expected a single instant 1099162799
+OffsetDateTime::from_unix_timestamp(-1830380400)?.to_timezone(timezones::db::africa::BISSAU).offset()
+// 1912-01-01T01:00:00Z: got -3740 (LMT), expected -3600 (-01)
+```
+
+- **Cross-checks:** tzcode 2022a oracle gives `kind: unique` 1099162799 and `[-3600,"-01",false]`. chrono-tz 0.10.4 and jiff 1.1.0 agree with the oracle.
+- **Data:** `6:00 RussiaAsia +06/+07 2004 Oct 31 2:00s` (Almaty) and `-1:02:20 - LMT 1912 Jan 1 1:00u` (Bissau). The transition is placed by the wall clock, 1 h early for Almaty and 1 h 2 m 20 s late for Bissau. That creates a phantom overlap or gap and wrong offsets in the hour around the transition.
+- **Extent:** the pre-2100 residue of the run. 78 OFFSET records before 2100 outside Iran, 1 to 8 per zone (for example Simferopol, Aqtau, Istanbul, Lisbon, Dublin, Bissau, Sao_Tome), the 38 "refused unambiguous wall time" ERROR entries, and a few hundred of the 8,468 `unique` l2u entries. chrono-tz, with the same post-2099 limitation, has 7,933 such entries, so the rest are post-2099.
+- **Upstream:** no matching time-tz issue; #5 (closed 2022) is about `assume_timezone` near a spring-forward and is unrelated. **NEW.**
+
+## Data-version residue (not bugs)
+
+- **Asia/Tehran / Iran:** the snapshot already contains 2022b's abolition of Iranian DST, which the 2022a oracle does not have. This accounts for the OFFSET entries in those zones from 2023-03-21 on. 400 records were written; records are capped at 200 per zone.
+- **DST_FLAG:** remaining entries in Casablanca, El_Aaiun, Dublin and Windhoek come from how time-tz derives isdst from negative saves.

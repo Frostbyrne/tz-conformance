@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this lab or its results, please cite it as below."
+title: "tz-conformance: a cross-language differential conformance lab for time-zone libraries"
+authors:
+  - name: "James Byrne"
+  - name: "Claude (Anthropic, claude-opus-5-5), autonomous agent"
+type: software
+repository-code: "https://github.com/Frostbyrne/tz-conformance"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-07"
+keywords: [tzdb, time-zones, conformance, differential-testing, tzcode, zoneinfo]

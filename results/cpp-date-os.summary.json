@@ -1,0 +1,68 @@
+{
+ "impl": "cpp-date-os",
+ "harness_dir": "harness/cpp",
+ "argv": [
+  "bin/date-os"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T03:38:12-0600",
+ "reported": {
+  "tzdata": "2026f",
+  "impl": "HowardHinnant/date v3.0.6-e4b21c9cdf51 USE_OS_TZDB=1 (TZif)"
+ },
+ "data_version_mismatch": false,
+ "oracle": "tzcode-2026f",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2026f/zoneinfo",
+ "impl_zone_count": 597,
+ "impl_extra_zones": [],
+ "elapsed_s": 55.2,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 1456891,
+  "l2u": 896364
+ },
+ "counts": {
+  "OFFSET": 0,
+  "ABBR": 0,
+  "DST_FLAG": 0,
+  "L2U_DEFAULT": 212028,
+  "L2U_CANDIDATE": 177528,
+  "MISSING_ZONE": 1,
+  "ERROR": 0,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "L2U_DEFAULT": {
+   "gap-start": 35504,
+   "gap-mid": 35504,
+   "gap-end": 35504,
+   "ovl-start": 35170,
+   "ovl-mid": 35170,
+   "ovl-end": 35170,
+   "ordinary": 6
+  },
+  "L2U_CANDIDATE": {
+   "gap-start": 35504,
+   "gap-mid": 71008,
+   "gap-end": 71008,
+   "ordinary": 8
+  },
+  "MISSING_ZONE": {
+   "zone": 1
+  }
+ },
+ "by_reason": {
+  "L2U_DEFAULT": {
+   "gap: impl refused": 106516,
+   "overlap: impl refused": 105512
+  },
+  "L2U_CANDIDATE": {
+   "gap: earlier == oracle later (fold-style swap)": 35504,
+   "gap: earlier inside gap (transition instant)": 71012,
+   "gap: later inside gap (transition instant)": 71012
+  }
+ }
+}

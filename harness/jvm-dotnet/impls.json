@@ -1,0 +1,8 @@
+{
+  "java-time-temurin25": ["bin/java-temurin25", "java-time-temurin25"],
+  "java-time-system8": ["bin/java-system8", "java-time-system8"],
+  "java-time-system26": ["bin/java-system26", "java-time-system26"],
+  "dotnet-tzi": ["bin/dotnet/TzHarness", "dotnet-tzi"],
+  "nodatime-tzdb": ["bin/dotnet/TzHarness", "nodatime-tzdb"],
+  "nodatime-bcl": ["bin/dotnet/TzHarness", "nodatime-bcl"]
+}

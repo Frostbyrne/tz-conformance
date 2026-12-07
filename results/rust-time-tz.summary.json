@@ -1,0 +1,130 @@
+{
+ "impl": "rust-time-tz",
+ "harness_dir": "harness/rust",
+ "argv": [
+  "bin/rust-tz-harness",
+  "time-tz"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T04:35:51-0600",
+ "reported": {
+  "impl": "time-tz 2.0.0 + time 0.3.55 (bundled tzdb)",
+  "tzdata": "2022a+ (unreleased git snapshot, pre-2022b)"
+ },
+ "data_version_mismatch": false,
+ "note": "oracle forced to tzcode-2022a+rearguard by --oracle-for (impl reports '2022a+ (unreleased git snapshot, pre-2022b)')",
+ "reported_after_restart": {
+  "impl": "time-tz 2.0.0 + time 0.3.55 (bundled tzdb)",
+  "tzdata": "2022a+ (unreleased git snapshot, pre-2022b)"
+ },
+ "oracle": "tzcode-2022a+rearguard",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2022a+rearguard/zoneinfo",
+ "impl_zone_count": 595,
+ "impl_extra_zones": [
+  "Europe/Kyiv"
+ ],
+ "elapsed_s": 524.0,
+ "zones_requested": 595,
+ "checked": {
+  "u2l": 1457934,
+  "l2u": 905902
+ },
+ "counts": {
+  "OFFSET": 40782,
+  "ABBR": 35,
+  "DST_FLAG": 2954,
+  "L2U_DEFAULT": 216030,
+  "L2U_CANDIDATE": 237432,
+  "MISSING_ZONE": 1,
+  "ERROR": 342,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "L2U_DEFAULT": {
+   "gap-start": 33288,
+   "gap-mid": 33288,
+   "gap-end": 33288,
+   "ovl-start": 35897,
+   "ovl-mid": 35897,
+   "ovl-end": 35897,
+   "gap-after": 3435,
+   "ovl-before": 3446,
+   "ordinary": 550,
+   "ovl-after": 519,
+   "gap-before": 523,
+   "chg-at": 2
+  },
+  "L2U_CANDIDATE": {
+   "gap-start": 69490,
+   "gap-mid": 69490,
+   "gap-end": 69490,
+   "gap-after": 6876,
+   "ovl-before": 6916,
+   "ovl-start": 3990,
+   "ovl-mid": 3990,
+   "ovl-end": 3990,
+   "ordinary": 1096,
+   "ovl-after": 1040,
+   "gap-before": 1048,
+   "chg-before": 10,
+   "chg-at": 6
+  },
+  "ERROR": {
+   "extreme": 304,
+   "gap-after": 3,
+   "ovl-before": 24,
+   "chg-before": 6,
+   "gap-before": 1,
+   "chg-at": 2,
+   "ovl-after": 2
+  },
+  "OFFSET": {
+   "trans": 11919,
+   "month": 1175,
+   "future": 27687,
+   "extreme": 1
+  },
+  "DST_FLAG": {
+   "trans": 1279,
+   "month": 1580,
+   "future": 91,
+   "extreme": 4
+  },
+  "ABBR": {
+   "trans": 35
+  },
+  "MISSING_ZONE": {
+   "zone": 1
+  }
+ },
+ "by_reason": {
+  "L2U_DEFAULT": {
+   "gap: impl refused": 98297,
+   "overlap: impl refused": 97295,
+   "unique": 8468,
+   "overlap": 10398,
+   "gap: impl default == earlier": 1572
+  },
+  "L2U_CANDIDATE": {
+   "gap: earlier refused": 98297,
+   "gap: later refused": 98297,
+   "gap: earlier == oracle later (fold-style swap)": 10314,
+   "unique: earlier not an oracle candidate": 8472,
+   "unique: later not an oracle candidate": 8494,
+   "overlap: earlier wrong pick (expected earlier)": 10398,
+   "unique: earlier refused": 8,
+   "unique: later refused": 8,
+   "overlap: later wrong pick (expected later)": 1557,
+   "gap: later == oracle earlier (fold-style swap)": 1572,
+   "overlap: later not an oracle candidate": 1,
+   "overlap: earlier not an oracle candidate": 14
+  },
+  "ERROR": {
+   "impl refused": 304,
+   "impl refused unambiguous wall time": 38
+  }
+ }
+}

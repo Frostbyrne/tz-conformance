@@ -1,0 +1,7 @@
+{
+  "py-zoneinfo-system": [".venv/bin/python", "-I", "harness.py", "zoneinfo-system"],
+  "py-zoneinfo-tzdata": [".venv/bin/python", "-I", "harness.py", "zoneinfo-tzdata"],
+  "py-dateutil": [".venv/bin/python", "-I", "harness.py", "dateutil"],
+  "py-pytz": [".venv/bin/python", "-I", "harness.py", "pytz"],
+  "py-pendulum": [".venv/bin/python", "-I", "harness.py", "pendulum"]
+}

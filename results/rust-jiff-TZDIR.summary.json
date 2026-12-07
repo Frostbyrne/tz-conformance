@@ -1,0 +1,56 @@
+{
+ "impl": "rust-jiff-TZDIR",
+ "harness_dir": "harness/rust",
+ "argv": [
+  "bin/rust-tz-harness",
+  "jiff-TZDIR"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T04:33:17-0600",
+ "reported": {
+  "impl": "jiff 1.1.0 (jiff::tz::db() with TZDIR=/home/frost/tz-conformance/tzdb/2026f/zoneinfo)",
+  "tzdata": "2026f"
+ },
+ "data_version_mismatch": false,
+ "oracle": "tzcode-2026f",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2026f/zoneinfo",
+ "impl_zone_count": 598,
+ "impl_extra_zones": [],
+ "elapsed_s": 48.3,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 1458974,
+  "l2u": 897272
+ },
+ "counts": {
+  "OFFSET": 0,
+  "ABBR": 0,
+  "DST_FLAG": 0,
+  "L2U_DEFAULT": 0,
+  "L2U_CANDIDATE": 1196,
+  "MISSING_ZONE": 0,
+  "ERROR": 1196,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "ERROR": {
+   "extreme": 1196
+  },
+  "L2U_CANDIDATE": {
+   "extreme": 1196
+  }
+ },
+ "by_reason": {
+  "ERROR": {
+   "impl refused": 598,
+   "impl refused unambiguous wall time": 598
+  },
+  "L2U_CANDIDATE": {
+   "unique: earlier refused": 598,
+   "unique: later refused": 598
+  }
+ }
+}

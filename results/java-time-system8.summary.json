@@ -1,0 +1,77 @@
+{
+ "impl": "java-time-system8",
+ "harness_dir": "harness/jvm-dotnet",
+ "argv": [
+  "bin/java-system8",
+  "java-time-system8"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T04:40:22-0600",
+ "reported": {
+  "tzdata": "2026b",
+  "impl": "java-time-system8 java.time Arch Linux 1.8.0_502-b07"
+ },
+ "data_version_mismatch": false,
+ "note": "oracle forced to tzcode-2026b+rearguard by --oracle-for (impl reports '2026b')",
+ "reported_after_restart": {
+  "tzdata": "2026b",
+  "impl": "java-time-system8 java.time Arch Linux 1.8.0_502-b07"
+ },
+ "oracle": "tzcode-2026b+rearguard",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2026b+rearguard/zoneinfo",
+ "impl_zone_count": 604,
+ "impl_extra_zones": [
+  "SystemV/AST4",
+  "SystemV/AST4ADT",
+  "SystemV/CST6",
+  "SystemV/CST6CDT",
+  "SystemV/EST5",
+  "SystemV/EST5EDT",
+  "SystemV/HST10",
+  "SystemV/MST7",
+  "SystemV/MST7MDT",
+  "SystemV/PST8",
+  "SystemV/PST8PDT",
+  "SystemV/YST9",
+  "SystemV/YST9YDT"
+ ],
+ "unlisted_but_loadable": [
+  "GMT+0",
+  "GMT-0"
+ ],
+ "elapsed_s": 562.4,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 1453674,
+  "l2u": 901269
+ },
+ "counts": {
+  "OFFSET": 0,
+  "ABBR": 0,
+  "DST_FLAG": 0,
+  "L2U_DEFAULT": 0,
+  "L2U_CANDIDATE": 109063,
+  "MISSING_ZONE": 5,
+  "ERROR": 0,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "L2U_CANDIDATE": {
+   "gap-start": 36353,
+   "gap-mid": 36353,
+   "gap-end": 36353,
+   "ordinary": 4
+  },
+  "MISSING_ZONE": {
+   "zone": 5
+  }
+ },
+ "by_reason": {
+  "L2U_CANDIDATE": {
+   "gap: earlier == oracle later (fold-style swap)": 109063
+  }
+ }
+}

@@ -1,0 +1,22 @@
+[package]
+name = "tzc-rust-harness"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "rust-tz-harness"
+path = "src/main.rs"
+
+[dependencies]
+serde_json = "=1.0.157"
+jiff-tzdb = "=1.0.0"
+chrono = { version = "=0.4.45", default-features = false, features = ["std", "clock"] }
+chrono-tz = { version = "=0.10.4" }
+jiff = { version = "=1.1.0", default-features = false, features = ["std", "tz-system", "tz-fat", "tzdb-zoneinfo", "tzdb-bundle-always"] }
+tz-rs = { version = "=0.7.3" }
+time = { version = "=0.3.55", features = ["macros"] }
+time-tz = { version = "=2.0.0", features = ["db"] }
+
+[profile.release]
+debug = false

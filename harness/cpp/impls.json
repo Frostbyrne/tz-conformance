@@ -1,0 +1,7 @@
+{
+  "cpp-date-os": ["bin/date-os"],
+  "cpp-date-text": ["bin/date-text"],
+  "cpp-stdchrono": ["bin/stdchrono"],
+  "cpp-glibc": ["bin/glibc"],
+  "cpp-icu": ["bin/icu"]
+}

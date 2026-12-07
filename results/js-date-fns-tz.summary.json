@@ -1,0 +1,76 @@
+{
+ "impl": "js-date-fns-tz",
+ "harness_dir": "harness/js",
+ "argv": [
+  "node",
+  "harness.js",
+  "date-fns-tz"
+ ],
+ "profile": "light",
+ "compare_options": {
+  "ignore": [
+   "abbr"
+  ],
+  "why": "date-fns-tz 'zzz' token comes from Intl (CLDR display names), not tzdb abbreviations"
+ },
+ "started": "2026-12-07T04:27:51-0600",
+ "reported": {
+  "tzdata": "2026e",
+  "impl": "date-fns-tz 3.2.0 + date-fns 4.4.0 (node 22.23.4 icu 78.3 cldr 48.0 tz 2026e)"
+ },
+ "data_version_mismatch": false,
+ "reported_after_restart": {
+  "tzdata": "2026e",
+  "impl": "date-fns-tz 3.2.0 + date-fns 4.4.0 (node 22.23.4 icu 78.3 cldr 48.0 tz 2026e)"
+ },
+ "oracle": "tzcode-2026e",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2026e/zoneinfo",
+ "impl_zone_count": 597,
+ "impl_extra_zones": [],
+ "elapsed_s": 618.5,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 848349,
+  "l2u": 626796
+ },
+ "counts": {
+  "OFFSET": 95211,
+  "ABBR": 0,
+  "DST_FLAG": 0,
+  "L2U_DEFAULT": 162694,
+  "L2U_CANDIDATE": 0,
+  "MISSING_ZONE": 1,
+  "ERROR": 0,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "OFFSET": {
+   "trans": 94667,
+   "past": 261,
+   "month": 272,
+   "future": 11
+  },
+  "L2U_DEFAULT": {
+   "gap-start": 35494,
+   "gap-mid": 35494,
+   "gap-end": 35494,
+   "extreme": 261,
+   "ovl-start": 18638,
+   "ovl-mid": 18654,
+   "ovl-end": 18657,
+   "ordinary": 2
+  },
+  "MISSING_ZONE": {
+   "zone": 1
+  }
+ },
+ "by_reason": {
+  "L2U_DEFAULT": {
+   "gap: impl default == earlier": 106484,
+   "unique": 261,
+   "overlap": 55949
+  }
+ }
+}

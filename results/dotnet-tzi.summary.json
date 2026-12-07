@@ -1,0 +1,118 @@
+{
+ "impl": "dotnet-tzi",
+ "harness_dir": "harness/jvm-dotnet",
+ "argv": [
+  "bin/dotnet/TzHarness",
+  "dotnet-tzi"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T04:04:15-0600",
+ "reported": {
+  "tzdata": "2026f",
+  "impl": "dotnet-tzi System.TimeZoneInfo .NET 10.0.9 TZDIR=/home/frost/tz-conformance/tzdb/2026f/zoneinfo/"
+ },
+ "data_version_mismatch": false,
+ "oracle": "tzcode-2026f",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2026f/zoneinfo",
+ "impl_zone_count": 598,
+ "impl_extra_zones": [],
+ "elapsed_s": 101.0,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 1458974,
+  "l2u": 897272
+ },
+ "counts": {
+  "OFFSET": 349315,
+  "ABBR": 0,
+  "DST_FLAG": 0,
+  "L2U_DEFAULT": 367245,
+  "L2U_CANDIDATE": 549297,
+  "MISSING_ZONE": 0,
+  "ERROR": 602,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "OFFSET": {
+   "trans": 2648,
+   "month": 327139,
+   "past": 18272,
+   "extreme": 1244,
+   "future": 12
+  },
+  "L2U_DEFAULT": {
+   "gap-before": 939,
+   "gap-start": 35261,
+   "gap-mid": 35261,
+   "gap-end": 35261,
+   "ordinary": 163558,
+   "extreme": 1095,
+   "ovl-before": 1095,
+   "ovl-start": 31299,
+   "ovl-mid": 31341,
+   "ovl-end": 31341,
+   "ovl-after": 212,
+   "gap-after": 335,
+   "chg-before": 180,
+   "chg-at": 67
+  },
+  "L2U_CANDIDATE": {
+   "gap-before": 1812,
+   "gap-start": 66394,
+   "gap-mid": 66056,
+   "gap-end": 66055,
+   "ordinary": 327113,
+   "extreme": 2190,
+   "ovl-start": 5101,
+   "ovl-mid": 5101,
+   "ovl-end": 5014,
+   "ovl-before": 1788,
+   "ovl-after": 598,
+   "gap-after": 1466,
+   "chg-before": 247,
+   "chg-at": 362
+  },
+  "ERROR": {
+   "chg-at": 114,
+   "gap-after": 398,
+   "gap-before": 3,
+   "ovl-after": 87
+  }
+ },
+ "by_reason": {
+  "L2U_DEFAULT": {
+   "unique": 167475,
+   "gap: other": 530,
+   "gap: impl default == earlier": 13793,
+   "overlap": 93979,
+   "gap: impl refused": 91464,
+   "overlap: impl refused": 4
+  },
+  "L2U_CANDIDATE": {
+   "unique: earlier not an oracle candidate": 166345,
+   "unique: later not an oracle candidate": 166932,
+   "gap: earlier inside gap (transition instant)": 422,
+   "gap: later inside gap (transition instant)": 422,
+   "gap: later == oracle earlier (fold-style swap)": 13793,
+   "overlap: later wrong pick (expected later)": 11043,
+   "unique: earlier refused": 1145,
+   "unique: later refused": 1145,
+   "overlap: earlier not an oracle candidate": 804,
+   "overlap: later not an oracle candidate": 2092,
+   "gap: earlier refused": 91464,
+   "gap: later refused": 91464,
+   "gap: earlier other": 108,
+   "gap: later other": 108,
+   "overlap: earlier wrong pick (expected earlier)": 1273,
+   "gap: earlier == oracle later (fold-style swap)": 729,
+   "overlap: earlier refused": 4,
+   "overlap: later refused": 4
+  },
+  "ERROR": {
+   "impl refused unambiguous wall time": 602
+  }
+ }
+}

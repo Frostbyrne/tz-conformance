@@ -1,0 +1,1 @@
+{"fault-crash":["/usr/bin/python3","-I","f.py","crash"],"fault-hang":["/usr/bin/python3","-I","f.py","hang"]}

@@ -1,0 +1,97 @@
+{
+ "impl": "rust-chrono-tz",
+ "harness_dir": "harness/rust",
+ "argv": [
+  "bin/rust-tz-harness",
+  "chrono-tz"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T04:25:53-0600",
+ "reported": {
+  "impl": "chrono-tz 0.10.4 + chrono 0.4.45 (bundled tzdb)",
+  "tzdata": "2025b"
+ },
+ "data_version_mismatch": false,
+ "reported_after_restart": {
+  "impl": "chrono-tz 0.10.4 + chrono 0.4.45 (bundled tzdb)",
+  "tzdata": "2025b"
+ },
+ "oracle": "tzcode-2025b",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2025b/zoneinfo",
+ "impl_zone_count": 597,
+ "impl_extra_zones": [],
+ "elapsed_s": 399.9,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 1462909,
+  "l2u": 906409
+ },
+ "counts": {
+  "OFFSET": 40138,
+  "ABBR": 0,
+  "DST_FLAG": 0,
+  "L2U_DEFAULT": 214651,
+  "L2U_CANDIDATE": 234898,
+  "MISSING_ZONE": 1,
+  "ERROR": 0,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "L2U_DEFAULT": {
+   "gap-start": 33236,
+   "gap-mid": 33236,
+   "gap-end": 33236,
+   "ovl-start": 35668,
+   "ovl-mid": 35668,
+   "ovl-end": 35668,
+   "gap-after": 3268,
+   "ovl-before": 3268,
+   "ordinary": 377,
+   "ovl-after": 513,
+   "gap-before": 513
+  },
+  "L2U_CANDIDATE": {
+   "gap-start": 69227,
+   "gap-mid": 69227,
+   "gap-end": 69227,
+   "gap-after": 6536,
+   "ovl-before": 6536,
+   "ovl-start": 3781,
+   "ovl-mid": 3781,
+   "ovl-end": 3781,
+   "ordinary": 750,
+   "ovl-after": 1026,
+   "gap-before": 1026
+  },
+  "OFFSET": {
+   "trans": 11343,
+   "month": 681,
+   "future": 28114
+  },
+  "MISSING_ZONE": {
+   "zone": 1
+  }
+ },
+ "by_reason": {
+  "L2U_DEFAULT": {
+   "gap: impl refused": 98173,
+   "overlap: impl refused": 97202,
+   "unique": 7933,
+   "overlap": 9804,
+   "gap: impl default == earlier": 1539
+  },
+  "L2U_CANDIDATE": {
+   "gap: earlier refused": 98173,
+   "gap: later refused": 98173,
+   "gap: earlier == oracle later (fold-style swap)": 9804,
+   "unique: earlier not an oracle candidate": 7933,
+   "unique: later not an oracle candidate": 7933,
+   "overlap: earlier wrong pick (expected earlier)": 9804,
+   "overlap: later wrong pick (expected later)": 1539,
+   "gap: later == oracle earlier (fold-style swap)": 1539
+  }
+ }
+}

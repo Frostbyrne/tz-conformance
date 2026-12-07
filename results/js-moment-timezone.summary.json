@@ -1,0 +1,76 @@
+{
+ "impl": "js-moment-timezone",
+ "harness_dir": "harness/js",
+ "argv": [
+  "node",
+  "harness.js",
+  "moment-tz"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T04:38:18-0600",
+ "reported": {
+  "tzdata": "2026f",
+  "impl": "moment-timezone 0.6.6 (data 2026f) + moment 2.31.0"
+ },
+ "data_version_mismatch": false,
+ "note": "oracle forced to tzcode-2026f+rearguard by --oracle-for (impl reports '2026f')",
+ "reported_after_restart": {
+  "tzdata": "2026f",
+  "impl": "moment-timezone 0.6.6 (data 2026f) + moment 2.31.0"
+ },
+ "oracle": "tzcode-2026f+rearguard",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2026f+rearguard/zoneinfo",
+ "impl_zone_count": 597,
+ "impl_extra_zones": [],
+ "elapsed_s": 123.3,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 1456891,
+  "l2u": 896364
+ },
+ "counts": {
+  "OFFSET": 570,
+  "ABBR": 0,
+  "DST_FLAG": 11645,
+  "L2U_DEFAULT": 950,
+  "L2U_CANDIDATE": 0,
+  "MISSING_ZONE": 1,
+  "ERROR": 0,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "DST_FLAG": {
+   "trans": 3131,
+   "month": 8443,
+   "extreme": 71
+  },
+  "OFFSET": {
+   "trans": 570
+  },
+  "L2U_DEFAULT": {
+   "gap-after": 163,
+   "ovl-before": 163,
+   "ovl-start": 163,
+   "ovl-mid": 163,
+   "ovl-end": 163,
+   "ovl-after": 27,
+   "gap-before": 27,
+   "gap-start": 27,
+   "gap-mid": 27,
+   "gap-end": 27
+  },
+  "MISSING_ZONE": {
+   "zone": 1
+  }
+ },
+ "by_reason": {
+  "L2U_DEFAULT": {
+   "unique": 380,
+   "overlap": 489,
+   "gap: impl default == earlier": 81
+  }
+ }
+}

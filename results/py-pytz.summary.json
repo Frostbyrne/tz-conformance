@@ -1,0 +1,127 @@
+{
+ "impl": "py-pytz",
+ "harness_dir": "harness/python",
+ "argv": [
+  ".venv/bin/python",
+  "-I",
+  "harness.py",
+  "pytz"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T04:17:51-0600",
+ "reported": {
+  "tzdata": "2026f",
+  "impl": "pytz 2026.6 (bundled data)"
+ },
+ "data_version_mismatch": false,
+ "oracle": "tzcode-2026f",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2026f/zoneinfo",
+ "impl_zone_count": 597,
+ "impl_extra_zones": [],
+ "elapsed_s": 280.3,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 1456891,
+  "l2u": 896364
+ },
+ "counts": {
+  "OFFSET": 478747,
+  "ABBR": 1840,
+  "DST_FLAG": 84,
+  "L2U_DEFAULT": 331161,
+  "L2U_CANDIDATE": 665653,
+  "MISSING_ZONE": 1,
+  "ERROR": 1079,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "OFFSET": {
+   "trans": 48073,
+   "month": 380742,
+   "past": 17941,
+   "extreme": 1136,
+   "future": 30855
+  },
+  "ERROR": {
+   "past": 261,
+   "extreme": 818
+  },
+  "L2U_DEFAULT": {
+   "gap-before": 2594,
+   "gap-start": 2594,
+   "gap-mid": 2594,
+   "gap-end": 2598,
+   "ordinary": 192226,
+   "extreme": 645,
+   "ovl-start": 32782,
+   "ovl-mid": 32782,
+   "ovl-end": 32782,
+   "ovl-before": 13576,
+   "ovl-after": 2376,
+   "gap-after": 13478,
+   "chg-before": 67,
+   "chg-at": 67
+  },
+  "L2U_CANDIDATE": {
+   "gap-before": 5188,
+   "gap-start": 55549,
+   "gap-mid": 55549,
+   "gap-end": 55549,
+   "ordinary": 384460,
+   "extreme": 2336,
+   "ovl-before": 27146,
+   "ovl-start": 15946,
+   "ovl-mid": 15946,
+   "ovl-end": 15946,
+   "ovl-after": 4814,
+   "gap-after": 26956,
+   "chg-before": 134,
+   "chg-at": 134
+  },
+  "DST_FLAG": {
+   "trans": 39,
+   "month": 45
+  },
+  "ABBR": {
+   "trans": 36,
+   "month": 1786,
+   "extreme": 18
+  },
+  "MISSING_ZONE": {
+   "zone": 1
+  }
+ },
+ "by_reason": {
+  "ERROR": {
+   "impl refused": 564,
+   "impl refused unambiguous wall time": 515
+  },
+  "L2U_DEFAULT": {
+   "unique": 225027,
+   "gap: other": 1207,
+   "overlap": 98348,
+   "gap: impl default == earlier": 6579
+  },
+  "L2U_CANDIDATE": {
+   "unique: earlier not an oracle candidate": 224917,
+   "unique: later not an oracle candidate": 224845,
+   "gap: earlier inside gap (transition instant)": 402,
+   "gap: later inside gap (transition instant)": 402,
+   "gap: earlier refused": 59557,
+   "gap: later refused": 59557,
+   "unique: earlier refused": 697,
+   "unique: later refused": 697,
+   "overlap: earlier not an oracle candidate": 822,
+   "overlap: later not an oracle candidate": 530,
+   "overlap: earlier wrong pick (expected earlier)": 39890,
+   "gap: earlier == oracle later (fold-style swap)": 39798,
+   "overlap: later wrong pick (expected later)": 6600,
+   "gap: earlier other": 180,
+   "gap: later other": 180,
+   "gap: later == oracle earlier (fold-style swap)": 6579
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "impl": "cpp-icu",
+ "harness_dir": "harness/cpp",
+ "argv": [
+  "bin/icu"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T03:42:34-0600",
+ "reported": {
+  "tzdata": "2026a",
+  "impl": "ICU4C 78.3 (bundled tz data)"
+ },
+ "data_version_mismatch": false,
+ "note": "oracle forced to tzcode-2026a+rearguard by --oracle-for (impl reports '2026a')",
+ "reported_after_restart": {
+  "tzdata": "2026a",
+  "impl": "ICU4C 78.3 (bundled tz data)"
+ },
+ "oracle": "tzcode-2026a+rearguard",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2026a+rearguard/zoneinfo",
+ "impl_zone_count": 638,
+ "impl_extra_zones": [
+  "ACT",
+  "AET",
+  "AGT",
+  "ART",
+  "AST",
+  "BET",
+  "BST",
+  "CAT",
+  "CNT",
+  "CST",
+  "CTT",
+  "Canada/East-Saskatchewan",
+  "EAT",
+  "ECT",
+  "IET",
+  "IST",
+  "JST",
+  "MIT",
+  "NET",
+  "NST",
+  "PLT",
+  "PNT",
+  "PRT",
+  "PST",
+  "SST",
+  "SystemV/AST4",
+  "SystemV/AST4ADT",
+  "SystemV/CST6",
+  "SystemV/CST6CDT",
+  "SystemV/EST5",
+  "SystemV/EST5EDT",
+  "SystemV/HST10",
+  "SystemV/MST7",
+  "SystemV/MST7MDT",
+  "SystemV/PST8",
+  "SystemV/PST8PDT",
+  "SystemV/YST9",
+  "SystemV/YST9YDT",
+  "US/Pacific-New",
+  "VST"
+ ],
+ "elapsed_s": 496.2,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 1465376,
+  "l2u": 907957
+ },
+ "counts": {
+  "OFFSET": 0,
+  "ABBR": 0,
+  "DST_FLAG": 0,
+  "L2U_DEFAULT": 108737,
+  "L2U_CANDIDATE": 0,
+  "MISSING_ZONE": 0,
+  "ERROR": 0,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "L2U_DEFAULT": {
+   "ovl-start": 36245,
+   "ovl-mid": 36245,
+   "ovl-end": 36245,
+   "ordinary": 2
+  }
+ },
+ "by_reason": {
+  "L2U_DEFAULT": {
+   "overlap": 108737
+  }
+ }
+}

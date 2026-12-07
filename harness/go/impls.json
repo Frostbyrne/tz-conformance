@@ -1,0 +1,5 @@
+{
+  "go-stdlib": ["bin/gostd", "file"],
+  "go-stdlib-ZONEINFO": ["bin/gostd", "env"],
+  "go-tzdata-embedded": ["bin/goembed"]
+}

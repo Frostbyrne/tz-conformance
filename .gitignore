@@ -1,0 +1,17 @@
+tzdb/
+cases/
+results/*.stderr.log
+results/.oracle-*
+__pycache__/
+results/.oracle-*.stderr
+findings/repro/rust/target/
+findings/repro/dotnet/bin/
+findings/repro/dotnet/obj/
+harness/*/.venv/
+harness/*/bin/
+harness/*/target/
+harness/*/node_modules/
+harness/*/vendor/
+harness/*/*/bin/
+harness/*/*/obj/
+results/*.jsonl

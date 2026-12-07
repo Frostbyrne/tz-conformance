@@ -1,0 +1,39 @@
+{
+ "impl": "tzcode-2026f",
+ "harness_dir": "harness/oracle-selftest",
+ "argv": [
+  "./run.sh"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T03:30:47-0600",
+ "reported": {
+  "tzdata": "2026f",
+  "impl": "tzcode-2026f localtime.c (reference oracle)"
+ },
+ "data_version_mismatch": false,
+ "oracle": "tzcode-2026f",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2026f/zoneinfo",
+ "impl_zone_count": 598,
+ "impl_extra_zones": [],
+ "elapsed_s": 441.5,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 1458974,
+  "l2u": 897272
+ },
+ "counts": {
+  "OFFSET": 0,
+  "ABBR": 0,
+  "DST_FLAG": 0,
+  "L2U_DEFAULT": 0,
+  "L2U_CANDIDATE": 0,
+  "MISSING_ZONE": 0,
+  "ERROR": 0,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {},
+ "by_reason": {}
+}

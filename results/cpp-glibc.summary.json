@@ -1,0 +1,49 @@
+{
+ "impl": "cpp-glibc",
+ "harness_dir": "harness/cpp",
+ "argv": [
+  "bin/glibc"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T03:42:00-0600",
+ "reported": {
+  "tzdata": "2026f",
+  "impl": "glibc 2.44 localtime_r/mktime (TZif from /home/frost/tz-conformance/tzdb/2026f/zoneinfo)"
+ },
+ "data_version_mismatch": false,
+ "oracle": "tzcode-2026f",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2026f/zoneinfo",
+ "impl_zone_count": 598,
+ "impl_extra_zones": [],
+ "elapsed_s": 33.7,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 1458974,
+  "l2u": 897272
+ },
+ "counts": {
+  "OFFSET": 0,
+  "ABBR": 0,
+  "DST_FLAG": 0,
+  "L2U_DEFAULT": 1035,
+  "L2U_CANDIDATE": 0,
+  "MISSING_ZONE": 0,
+  "ERROR": 0,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "L2U_DEFAULT": {
+   "gap-start": 345,
+   "gap-mid": 345,
+   "gap-end": 345
+  }
+ },
+ "by_reason": {
+  "L2U_DEFAULT": {
+   "gap: impl default == earlier": 1035
+  }
+ }
+}

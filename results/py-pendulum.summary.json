@@ -1,0 +1,60 @@
+{
+ "impl": "py-pendulum",
+ "harness_dir": "harness/python",
+ "argv": [
+  ".venv/bin/python",
+  "-I",
+  "harness.py",
+  "pendulum"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T04:22:31-0600",
+ "reported": {
+  "tzdata": "2026f",
+  "impl": "pendulum 3.3.0 (zoneinfo-backed), TZPATH=['/home/frost/tz-conformance/tzdb/2026f/zoneinfo']"
+ },
+ "data_version_mismatch": false,
+ "oracle": "tzcode-2026f",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2026f/zoneinfo",
+ "impl_zone_count": 598,
+ "impl_extra_zones": [],
+ "elapsed_s": 200.3,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 1458974,
+  "l2u": 897272
+ },
+ "counts": {
+  "OFFSET": 0,
+  "ABBR": 0,
+  "DST_FLAG": 0,
+  "L2U_DEFAULT": 105512,
+  "L2U_CANDIDATE": 0,
+  "MISSING_ZONE": 0,
+  "ERROR": 564,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "ERROR": {
+   "past": 261,
+   "extreme": 303
+  },
+  "L2U_DEFAULT": {
+   "ovl-start": 35170,
+   "ovl-mid": 35170,
+   "ovl-end": 35170,
+   "ordinary": 2
+  }
+ },
+ "by_reason": {
+  "ERROR": {
+   "impl refused": 564
+  },
+  "L2U_DEFAULT": {
+   "overlap": 105512
+  }
+ }
+}

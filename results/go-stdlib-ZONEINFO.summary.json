@@ -1,0 +1,55 @@
+{
+ "impl": "go-stdlib-ZONEINFO",
+ "harness_dir": "harness/go",
+ "argv": [
+  "bin/gostd",
+  "env"
+ ],
+ "profile": "moderate",
+ "compare_options": {},
+ "started": "2026-12-07T03:51:45-0600",
+ "reported": {
+  "impl": "go-stdlib time.LoadLocation with ZONEINFO (go1.26.5-X:nodwarf5)",
+  "tzdata": "2026f"
+ },
+ "data_version_mismatch": false,
+ "oracle": "tzcode-2026f",
+ "zoneinfo": "/home/frost/tz-conformance/tzdb/2026f/zoneinfo",
+ "impl_zone_count": 598,
+ "impl_extra_zones": [],
+ "elapsed_s": 70.4,
+ "zones_requested": 598,
+ "checked": {
+  "u2l": 1458974,
+  "l2u": 897272
+ },
+ "counts": {
+  "OFFSET": 0,
+  "ABBR": 0,
+  "DST_FLAG": 0,
+  "L2U_DEFAULT": 106062,
+  "L2U_CANDIDATE": 0,
+  "MISSING_ZONE": 0,
+  "ERROR": 0,
+  "CRASH": 0,
+  "TIMEOUT": 0,
+  "PROTOCOL": 0
+ },
+ "by_tag": {
+  "L2U_DEFAULT": {
+   "gap-start": 16711,
+   "gap-mid": 16702,
+   "gap-end": 16697,
+   "ovl-start": 18638,
+   "ovl-mid": 18654,
+   "ovl-end": 18657,
+   "ordinary": 3
+  }
+ },
+ "by_reason": {
+  "L2U_DEFAULT": {
+   "gap: impl default == earlier": 50113,
+   "overlap": 55949
+  }
+ }
+}

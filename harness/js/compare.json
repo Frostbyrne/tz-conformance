@@ -1,0 +1,5 @@
+{
+  "js-node-intl": {"ignore": ["abbr"], "why": "Intl.DateTimeFormat timeZoneName:'short' returns CLDR en-US display names (EST, GMT+1, GMT+5:30), not tzdb abbreviations"},
+  "js-luxon": {"ignore": ["abbr"], "why": "luxon offsetNameShort comes from Intl (CLDR display names), not tzdb abbreviations"},
+  "js-date-fns-tz": {"ignore": ["abbr"], "why": "date-fns-tz 'zzz' token comes from Intl (CLDR display names), not tzdb abbreviations"}
+}
