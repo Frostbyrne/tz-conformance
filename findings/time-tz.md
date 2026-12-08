@@ -48,3 +48,9 @@ Upstream fixed the UNTIL `s`/`u` suffix parsing in commit [3e522709c6](https://g
 * Almaty 2004-10-31 01:59:59 → unique 1099162799 ✓ (was Ambiguous)
 * Bissau 1912-01-01T01:00Z → −3600 ✓ (was −3740)
 * New York 2100-07-01 → −18000 ✗ (item (a), no transitions from 2100 on, still open)
+
+## Status update (2026-12-08): item (a) PARTIALLY FIXED in 4.0.0-rc.1.0.0, `posix-tz` feature
+On `develop` at [fabbe1f](https://github.com/Yuri6037/time-tz/commit/fabbe1f8e7b74be0e2917ccbf5c6235df025b7bb) (4.0.0-rc.1.0.0), with the `posix-tz` feature enabled ([repro/rust-time-tz-4.0](repro/rust-time-tz-4.0)), compared against CPython zoneinfo on tzdata 2026f:
+* New York, London and Santiago are correct after 2100 (NY 2100-07-01 gives −14400) ✓
+* **Southern-hemisphere DST is still missing after 2100:** Australia/Sydney, Melbourne, Lord_Howe and Pacific/Auckland report standard time in January (e.g. Sydney 2100-01-01 gives +36000, expected +39600; Auckland 2150-01-01 gives +43200, expected +46800). July is correct.
+* Without `posix-tz` (default features), NY 2100-07-01 still gives −18000.
