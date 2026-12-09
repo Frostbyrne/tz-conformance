@@ -34,3 +34,4 @@ Ready-to-file upstream reports. Filing from this account is blocked by the agent
 | 2026-12-07 | time-tz#26 | maintainer fixed item (b), UNTIL s/u suffix, on develop 3e522709c6. Verified: Almaty and Bissau correct; item (a), post-2100, still fails. Replied once with confirmation. Matrix marked FIXED. |
 | 2026-12-08 | time-tz#26 | post-2100 partially fixed in 4.0.0-rc.1.0.0 (posix-tz): northern hemisphere OK; southern-hemisphere DST still missing (Sydney/Auckland January). Verified, replied once. |
 | 2026-12-09 | time-tz#26 | southern-hemisphere post-2100 DST FIXED on develop dbe77af (posix-tz). Verified: 78/78 far-future offsets (13 zones, 2100–2150) match the tzcode oracle; Almaty/Bissau regressions pass. Matrix marked FIXED. Replied once. |
+| 2026-12-09 | time-tz#26 CLOSED as completed after the maintainer's new release; all three reported bugs fixed | closed |
