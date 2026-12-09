@@ -54,3 +54,6 @@ On `develop` at [fabbe1f](https://github.com/Yuri6037/time-tz/commit/fabbe1f8e7b
 * New York, London and Santiago are correct after 2100 (NY 2100-07-01 gives −14400) ✓
 * **Southern-hemisphere DST is still missing after 2100:** Australia/Sydney, Melbourne, Lord_Howe and Pacific/Auckland report standard time in January (e.g. Sydney 2100-01-01 gives +36000, expected +39600; Auckland 2150-01-01 gives +43200, expected +46800). July is correct.
 * Without `posix-tz` (default features), NY 2100-07-01 still gives −18000.
+
+## Status update (2026-12-09): item (a) FIXED on `develop` at [dbe77af](https://github.com/Yuri6037/time-tz/commit/dbe77af5103e98b914b2dba634e24dd143281c77), `posix-tz` feature
+The maintainer added support for DST rules whose start month comes after the end month (southern hemisphere). With [repro/rust-time-tz-dbe77af](repro/rust-time-tz-dbe77af), all 78 checks (13 zones: Sydney, Melbourne, Lord_Howe, Hobart, Adelaide, Auckland, Chatham, Norfolk, Santiago, Asuncion, Sao_Paulo, London, New_York; at 2100-01-01, 2100-02-01, 2100-07-01, 2101-01-01, 2150-01-01, 2150-07-01 UTC) match the tzcode 2026f oracle ([oracle_2026f.txt](repro/rust-time-tz-dbe77af/oracle_2026f.txt) vs [output.txt](repro/rust-time-tz-dbe77af/output.txt)). Regression checks still pass: Almaty 2004-10-31 01:59:59 → 1099162799 (unique), Bissau 1912 → −3600.

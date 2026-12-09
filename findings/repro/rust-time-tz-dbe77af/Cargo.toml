@@ -1,0 +1,8 @@
+[package]
+name = "tz-repro"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+time = "=0.3.55"
+time-tz = { git = "https://github.com/Yuri6037/time-tz", rev = "dbe77af5103e98b914b2dba634e24dd143281c77", features = ["db", "posix-tz"] }

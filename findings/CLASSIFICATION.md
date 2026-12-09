@@ -41,7 +41,7 @@
 | rust-jiff-bundled | 2026f, rearguard | same as jiff | – |
 | rust-tz-rs | – | `unique()` refuses gaps/overlaps; `earliest/latest` = transition instant in gaps | – |
 | rust-chrono-tz | 2025b | `LocalResult::None/Ambiguous` refusals; numeric abbreviations returned as `None` | KNOWN: no transitions from 2100 on (chronotope/chrono-tz#135) |
-| rust-time-tz | 2022a+ snapshot (Iran residue), rearguard | as chrono-tz | NEW → PARTIALLY FIXED in 4.0.0-rc.1.0.0 with `posix-tz` (northern hemisphere OK; southern-hemisphere DST still missing): no transitions from 2100 on; NEW → **FIXED** on develop in [3e522709c6](https://github.com/Yuri6037/time-tz/commit/3e522709c69b42c01b55fdaf4abddaedf53054f2): Zone UNTIL `s`/`u` suffix ignored (Almaty 2004, Bissau 1912) |
+| rust-time-tz | 2022a+ snapshot (Iran residue), rearguard | as chrono-tz | NEW → **FIXED** on develop [dbe77af](https://github.com/Yuri6037/time-tz/commit/dbe77af5103e98b914b2dba634e24dd143281c77) with `posix-tz` (northern and southern hemisphere verified to 2150): no transitions from 2100 on; NEW → **FIXED** on develop in [3e522709c6](https://github.com/Yuri6037/time-tz/commit/3e522709c69b42c01b55fdaf4abddaedf53054f2): Zone UNTIL `s`/`u` suffix ignored (Almaty 2004, Bissau 1912) |
 
 ### How to reproduce this run
 The run used two driver processes at a time, at nice 19.
